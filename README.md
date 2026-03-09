@@ -1,12 +1,21 @@
-# Arrays Practice Problems
+# DSA Practice Repository
 
-This folder contains Java solutions for Array and ArrayList problems from LeetCode.
+Welcome to my **Data Structures & Algorithms (DSA) Practice Repository**! 🚀  
 
-## Problems
+This repository is designed to help me (and anyone else) **learn and practice DSA problems** in a structured way using **Java**.
 
-1. Remove Duplicates from Sorted Array
-2. Move Zeroes
-3. Contains Duplicate
-4. Intersection of Two Arrays II
-5. Plus One
-6. Best Time to Buy and Sell Stock
+## **Repository Structure**
+
+```text
+DSA-Practice/
+ ├── Arrays/
+ │    ├── TwoSum.java
+ │    ├── TwoSum_README.md
+ │    ├── MoveZeroes.java
+ │    └── MoveZeroes_README.md
+ ├── LinkedList/
+ │    └── ... (problems coming soon)
+ ├── HashSet/
+ │    └── ... (problems coming soon)
+(coming soon)
+ └── README.md (this file)
